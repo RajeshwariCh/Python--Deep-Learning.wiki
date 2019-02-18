@@ -6,5 +6,13 @@
 ***
 Objective: To implement different algorithms using the  iris dataset
 
-Standard Approach: We need to download the data on which we need to run the algorithm.
-Program1: Implementing Naïve Bayes method using scikit-learn library 
+**Program1**: Implementing Naïve Bayes method using scikit-learn library. Here we divide the data into training set and Test set. We will fit the model with the training set and test it using the test set. We will then calculate the accuracy. I have used the Gaussian model. we can also use Multinomial and Bernoulli.
+
+**Code**: 
+![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog1.PNG) 
+  
+**Output**:
+![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog1output.PNG)
+
+Program2: 
+ 
