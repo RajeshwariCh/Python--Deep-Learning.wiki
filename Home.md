@@ -14,5 +14,22 @@ Objective: To implement different algorithms using the  iris dataset
 **Output**:
 ![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog1output.PNG)
 
-Program2: 
+**Program2**: Implement SVM algorithm using the same Data Set and library.Here we use the SVM linear parameter. 
+
+**Code**: 
+![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog2.PNG)
+
+**Output**:
+
+![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog2output.PNG)
+
+**Program3**: Here we use SVM but we pass rbf as the parameter
+
+**Code**:
+
+![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog3.PNG)
+
+**Output**:
+
+![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog3output.PNG)
  
