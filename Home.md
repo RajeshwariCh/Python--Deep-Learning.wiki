@@ -32,4 +32,8 @@
 **Output**:
 
 ![](https://github.com/RajeshwariCh/Python--Deep-Learning/blob/master/ICP4/prog3output.PNG)
+
+**Video Link**: https://youtu.be/lvL-MampwBY
+
+
  
