@@ -1,10 +1,10 @@
-### PYTHON DEEP LEARNING
+****### PYTHON DEEP LEARNING
 ### IN CLASS PROGRAMMING 4
 
 ### NAME : RAJESHWARI CHOLLETI
 ### CLASS ID : 08
 ***
-Objective: To implement different algorithms using the  iris dataset
+**Objective**: To implement different algorithms using the  iris dataset
 
 **Program1**: Implementing Naïve Bayes method using scikit-learn library. Here we divide the data into training set and Test set. We will fit the model with the training set and test it using the test set. We will then calculate the accuracy. I have used the Gaussian model. we can also use Multinomial and Bernoulli.
 
